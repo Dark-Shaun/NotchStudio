@@ -1,0 +1,36 @@
+# Publishes site/ to GitHub Pages (https://dark-shaun.github.io/NotchStudio/).
+# Free Pages needs a public repository, so this skips itself while the repository is private.
+# After making the repository public: Settings → Pages → Source: "GitHub Actions", then run
+# this workflow once (Actions → Website → Run workflow). Later pushes to site/ publish by themselves.
+name: Website
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

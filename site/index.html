@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notch Studio: design what lives in your MacBook's notch</title>
+  <meta name="description" content="A free, open-source Mac app for designing what grows out of your MacBook's notch: a focus timer, your music, your next meeting and your word goal. No account, no internet.">
+  <meta name="theme-color" content="#0d1311">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Notch Studio">
+  <meta property="og:description" content="Design what lives in your MacBook's notch. Free and open source for macOS 14 or later.">
+  <meta property="og:url" content="https://dark-shaun.github.io/NotchStudio/">
+  <meta property="og:image" content="https://dark-shaun.github.io/NotchStudio/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Notch Studio home">
+      <img src="assets/img/icon.png" alt="" width="32" height="32">
+      <span>Notch Studio</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#next">What's next</a>
+      <a href="#collaborate">Collaborate</a>
+    </nav>
+    <a class="button small ghost" href="https://github.com/Dark-Shaun/NotchStudio">GitHub</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="eyebrow">Free · Open source · macOS 14 or later</p>
+      <h1>Design what lives<br>in your notch.</h1>
+      <p class="lead">Notch Studio turns the black notch on your MacBook into a small, useful island: a focus timer,
+        your music, your next meeting and today's word goal. You design it, it stays there.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/Dark-Shaun/NotchStudio/releases/latest/download/NotchStudio-1.0.0.dmg">
+          <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Mac
+        </a>
+        <a class="button ghost" href="#film">Watch the film</a>
+      </div>
+      <p class="fine">Version 1.0.0 · 1.4 MB · Apple Silicon and Intel · <a href="#install">How to install</a></p>
+      <figure class="screen">
+        <img src="assets/img/hero.png" width="1280" height="400"
+             alt="The top of a MacBook screen. A black island hangs from the notch with a focus timer at 18:20, the song Night Drive with play controls, the next meeting Design review in 12 minutes, and 640 of 1,000 words written.">
+      </figure>
+    </section>
+
+    <section class="film" id="film" aria-labelledby="film-title">
+      <h2 id="film-title" class="visually-hidden">Launch film</h2>
+      <video controls playsinline preload="none" poster="assets/launch.jpg" width="1920" height="1080">
+        <source src="assets/launch.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="assets/launch.mp4">Download it</a> instead.
+      </video>
+      <p class="fine">45 seconds, no sound.</p>
+    </section>
+
+    <section id="features" aria-labelledby="widgets-title">
+      <p class="eyebrow">Four widgets, real data</p>
+      <h2 id="widgets-title">Everything you glance at, right under your camera.</h2>
+      <div class="grid four">
+        <article class="card">
+          <img src="assets/img/widget-focusTimer.png" width="340" height="220" alt="Focus timer widget showing 18:20 left with a teal progress ring.">
+          <h3>Focus timer</h3>
+          <p>Start a 15, 25 or 50 minute session from the notch. Pause, stop, and hear a soft chime at the end.</p>
+        </article>
+        <article class="card">
+          <img src="assets/img/widget-nowPlaying.png" width="340" height="220" alt="Now playing widget showing Night Drive with back, pause and forward buttons.">
+          <h3>Now playing</h3>
+          <p>The song from Spotify or Apple Music, with play, pause and skip that really work.</p>
+        </article>
+        <article class="card">
+          <img src="assets/img/widget-nextMeeting.png" width="340" height="220" alt="Next meeting widget showing Design review in 12 minutes.">
+          <h3>Next meeting</h3>
+          <p>Your next event from Calendar, so the 3 o'clock never sneaks up on you.</p>
+        </article>
+        <article class="card">
+          <img src="assets/img/widget-wordGoal.png" width="340" height="220" alt="Word goal widget showing 640 of 1,000 words with a progress bar.">
+          <h3>Word goal</h3>
+          <p>Counts today's words in the document you pick and shows how close you are to your goal.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="editor-title">
+      <div class="copy">
+        <p class="eyebrow">The editor</p>
+        <h2 id="editor-title">Design it like a slide.</h2>
+        <ul class="ticks">
+          <li>Drag widgets onto the island, move them, resize them. Everything snaps neatly.</li>
+          <li>Pick fill and accent colours, round the corners, undo anything.</li>
+          <li>Start from a template: Student, Writer or Developer.</li>
+          <li><strong>Preview on my Mac</strong> shows it in your real notch before you commit.</li>
+        </ul>
+      </div>
+      <figure class="window">
+        <img src="assets/img/editor.png" width="1360" height="760" loading="lazy"
+             alt="The Notch Studio editor: a widget library on the left, the island on a stage in the middle with the Now playing tile selected, and size, position and colour controls on the right.">
+      </figure>
+    </section>
+
+    <section aria-labelledby="sizes-title">
+      <p class="eyebrow">Four sizes</p>
+      <h2 id="sizes-title">Small when you're busy. Big when you want it.</h2>
+      <p class="lead narrow">Design Compact, Medium, Large and Wings (beside the notch). <strong>Make other sizes</strong>
+        builds the smaller ones from your Large design in one click.</p>
+      <figure class="plain">
+        <img src="assets/img/sizes.png" width="1240" height="560" loading="lazy"
+             alt="The same island in four sizes: Large with four widgets, Compact and Wings with the timer and word count, and Medium with three widgets.">
+      </figure>
+    </section>
+
+    <section class="split reverse" aria-labelledby="publish-title">
+      <div class="copy">
+        <p class="eyebrow">Publish</p>
+        <h2 id="publish-title">One click, and it's yours every day.</h2>
+        <p>Click <strong>Publish</strong> and Notch Studio keeps your island in the notch, even after a restart. You choose
+          when it shows:</p>
+        <ul class="ticks">
+          <li><strong>While a timer runs</strong>, so the notch stays quiet the rest of the time</li>
+          <li><strong>Always</strong>, in Wings beside the notch</li>
+          <li><strong>Only on hover</strong>, out of sight until you want it</li>
+        </ul>
+        <p>Hover over the notch any time for the full Large design and the timer controls.</p>
+      </div>
+      <figure class="screen small">
+        <img src="assets/img/wings.png" width="600" height="80" loading="lazy"
+             alt="Wings: a slim island beside the notch with the timer on the left and the word count on the right.">
+      </figure>
+    </section>
+
+    <section class="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Private and light, by design.</h2>
+      <div class="grid three">
+        <div class="point"><h3>No account</h3><p>Download it and use it. Nothing to sign up for.</p></div>
+        <div class="point"><h3>No internet</h3><p>The app has no network access at all. Nothing leaves your Mac.</p></div>
+        <div class="point"><h3>Light on your Mac</h3><p>Close to zero CPU when idle and about 60 MB of memory. Nothing polls in the background.</p></div>
+      </div>
+      <p class="fine">It runs in Apple's App Sandbox and asks only for what your widgets use: Calendar, control of
+        Music or Spotify, and the one document you pick.</p>
+    </section>
+
+    <section id="install" aria-labelledby="install-title">
+      <p class="eyebrow">Install</p>
+      <h2 id="install-title">Five steps, about a minute.</h2>
+      <p class="lead narrow">Notch Studio is free and isn't registered with Apple, so macOS asks you to confirm it once.
+        That's all the warning means.</p>
+      <ol class="steps">
+        <li><span class="num">1</span><div><h3>Download and open</h3><p><a href="https://github.com/Dark-Shaun/NotchStudio/releases/latest/download/NotchStudio-1.0.0.dmg">Download NotchStudio-1.0.0.dmg</a> and double-click it.</p></div></li>
+        <li><span class="num">2</span><div><h3>Drag to Applications</h3><p>Drag <strong>Notch Studio</strong> onto the <strong>Applications</strong> folder in the window that opens.</p></div></li>
+        <li><span class="num">3</span><div><h3>Open it once</h3><p>Double-click Notch Studio in Applications. macOS says it can't check the app. Click <span class="key">Done</span>.</p></div></li>
+        <li><span class="num">4</span><div><h3>Click Open Anyway</h3>
+          <p>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll down to <em>Security</em>, and click <strong>Open Anyway</strong>. Confirm with your password or Touch ID.</p>
+          <div class="mock" aria-hidden="true">
+            <span class="mock-text">"Notch Studio" was blocked to protect your Mac.</span>
+            <span class="mock-button">Open Anyway</span>
+          </div>
+        </div></li>
+        <li><span class="num">5</span><div><h3>Done</h3><p>Notch Studio opens. From now on it opens like any other app.</p></div></li>
+      </ol>
+      <p class="fine center">On macOS 14 you can also right-click the app and choose <strong>Open</strong>. Prefer to build it yourself?
+        <a href="https://github.com/Dark-Shaun/NotchStudio#build-it-yourself-for-developers">Build from source</a>, no warning at all.</p>
+    </section>
+
+    <section id="next" aria-labelledby="next-title">
+      <p class="eyebrow">What's next</p>
+      <h2 id="next-title">Where Notch Studio is going.</h2>
+      <div class="grid three">
+        <article class="card text">
+          <span class="tag">Planned</span>
+          <h3>More widgets</h3>
+          <p>New kinds of widgets, grouped by what you do. Ideas so far: battery, reminders and a world clock.</p>
+        </article>
+        <article class="card text">
+          <span class="tag soft">Exploring</span>
+          <h3>Design by chatting</h3>
+          <p>Describe the island you want in plain words and let Notch Studio lay it out for you to fine-tune.</p>
+        </article>
+        <article class="card text">
+          <span class="tag soft">Your idea</span>
+          <h3>What would you put in your notch?</h3>
+          <p>The roadmap follows what people ask for. <a href="https://github.com/Dark-Shaun/NotchStudio/issues/new">Suggest a widget</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="collab" id="collaborate" aria-labelledby="collab-title">
+      <p class="eyebrow">Collaborate</p>
+      <h2 id="collab-title">Build it with us.</h2>
+      <p class="lead narrow">Notch Studio is open source under the MIT license. Designers, Swift developers and people
+        with good ideas are all welcome.</p>
+      <div class="grid four">
+        <a class="card link" href="https://github.com/Dark-Shaun/NotchStudio/issues/new">
+          <h3>Report a bug</h3><p>Something look off? Tell us what happened and your Mac model.</p></a>
+        <a class="card link" href="https://github.com/Dark-Shaun/NotchStudio/discussions">
+          <h3>Share an idea</h3><p>Widgets, designs, questions. Start a discussion.</p></a>
+        <a class="card link" href="https://github.com/Dark-Shaun/NotchStudio/blob/main/CONTRIBUTING.md">
+          <h3>Contribute code</h3><p>SwiftUI and Swift 6. Read the guide, pick an issue, open a pull request.</p></a>
+        <a class="card link" href="https://github.com/Dark-Shaun/NotchStudio">
+          <h3>Star the project</h3><p>It helps other Mac users find Notch Studio.</p></a>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <details><summary>Is it really free?</summary><p>Yes. No trial, no ads, no account. The code is open under the MIT license.</p></details>
+      <details><summary>Why does macOS warn me the first time?</summary><p>Apple charges developers $99 a year to register apps. Notch Studio isn't registered, so macOS asks you to confirm it once with <strong>Open Anyway</strong>. You can read every line of the code on GitHub, or build it yourself.</p></details>
+      <details><summary>My Mac has no notch. Does it work?</summary><p>Yes. The island hangs from the top centre of the screen instead.</p></details>
+      <details><summary>Does it work on Intel Macs?</summary><p>Yes. One download works on Apple Silicon and Intel Macs with macOS 14 (Sonoma) or later.</p></details>
+      <details><summary>Does it need the internet?</summary><p>No. The app has no network access, and nothing you do leaves your Mac.</p></details>
+      <details><summary>How do I remove it?</summary><p>Turn off <strong>Open at Login</strong> in the menu bar item, quit, and drag the app to the Bin. To delete its settings too, remove <code>~/Library/Containers/com.notchstudio.NotchStudio</code>.</p></details>
+    </section>
+
+    <section class="cta">
+      <img src="assets/img/icon.png" alt="" width="96" height="96" loading="lazy">
+      <h2>Give your notch something to do.</h2>
+      <a class="button primary" href="https://github.com/Dark-Shaun/NotchStudio/releases/latest/download/NotchStudio-1.0.0.dmg">Download for Mac</a>
+      <p class="fine">Free · macOS 14 or later · Apple Silicon and Intel</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Notch Studio is open source under the <a href="https://github.com/Dark-Shaun/NotchStudio/blob/main/LICENSE">MIT license</a>.
+      <a href="https://github.com/Dark-Shaun/NotchStudio">Source on GitHub</a>.</p>
+    <p class="fine">Not affiliated with Apple. MacBook and macOS are trademarks of Apple Inc.</p>
+  </footer>
+</body>
+</html>
