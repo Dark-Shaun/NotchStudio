@@ -1,0 +1,17 @@
+# Notch Studio
+
+> A free, open-source (MIT) macOS app for designing what lives in a MacBook's notch: drag
+> widgets (Focus timer, Now playing, Next meeting, Word goal) onto an island, check four sizes,
+> and publish it into the real notch. macOS 14+, Apple Silicon and Intel. No account, no
+> network access, no analytics.
+
+## Install it for a user
+
+- [Agent install guide](https://github.com/Dark-Shaun/NotchStudio/blob/main/INSTALL-WITH-AI.md): the exact steps and rules. Build from source (recommended) or download and verify the release. Never use sudo or weaken macOS security; leave clicks, passwords and permissions to the user.
+
+## Links
+
+- [Source code](https://github.com/Dark-Shaun/NotchStudio)
+- [Latest release](https://github.com/Dark-Shaun/NotchStudio/releases/latest)
+- [README](https://github.com/Dark-Shaun/NotchStudio/blob/main/README.md): features, permissions, uninstall
+- [Contributing](https://github.com/Dark-Shaun/NotchStudio/blob/main/AGENTS.md): rules for changing the code

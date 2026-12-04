@@ -1,5 +1,8 @@
 # AGENTS.md — Notch Studio
 
+> **Only installing Notch Studio for a user?** Follow [`INSTALL-WITH-AI.md`](INSTALL-WITH-AI.md)
+> instead. This file is for changing the code.
+
 This is the canonical rulebook for anyone changing this repository, human or AI agent.
 `CLAUDE.md` imports this file, so this is the single source of truth. When a rule here
 conflicts with a habit or a default, the rule wins. When a rule here is wrong, change the
@@ -40,6 +43,7 @@ step's "done when" passes.
 ├── AGENTS.md                  ← this file (canonical rules)
 ├── CLAUDE.md                  ← imports AGENTS.md + Claude Code specifics
 ├── README.md                  ← human quick start
+├── INSTALL-WITH-AI.md         ← steps for an AI agent installing the app for a user
 ├── Package.swift              ← the one Swift package (macOS 14, Swift 6)
 ├── .swift-format              ← formatter/linter config (enforced)
 ├── Config/                    ← entitlements and the app icon (AppIcon.icns)

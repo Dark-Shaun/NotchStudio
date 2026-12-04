@@ -29,6 +29,21 @@ without a notch, the island hangs from the top centre of the screen.
    **Open Anyway** next to "Notch Studio was blocked". Confirm with your password or Touch ID.
 5. Notch Studio opens. You only do this once; after that it opens like any other app.
 
+### Or let an AI agent install it
+
+Paste this into Claude Code, Codex, Cursor, Gemini CLI or another agent that can run commands:
+
+```text
+Install Notch Studio on my Mac by following
+https://github.com/Dark-Shaun/NotchStudio/blob/main/INSTALL-WITH-AI.md exactly.
+Tell me before each step that needs a click or my password, and don't change any
+macOS security setting.
+```
+
+[INSTALL-WITH-AI.md](INSTALL-WITH-AI.md) tells the agent exactly what to run: build from source
+(or download and check the checksum), install and open it. It never uses `sudo` or turns off
+macOS security, and it leaves clicks, passwords and permissions to you.
+
 ### Why the warning?
 
 Notch Studio is free and open source, and it isn't registered with Apple (that costs $99 a

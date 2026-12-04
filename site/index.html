@@ -15,6 +15,7 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/icon.png">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="alternate" type="text/plain" title="For AI agents" href="llms.txt">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +37,7 @@
   <main id="main">
     <section class="hero" id="top">
       <p class="eyebrow">Free · Open source · macOS 14 or later</p>
-      <h1>Design what lives<br>in your notch.</h1>
+      <h1>Design what lives <br>in your notch.</h1>
       <p class="lead">Notch Studio turns the black notch on your MacBook into a small, useful island: a focus timer,
         your music, your next meeting and today's word goal. You design it, it stays there.</p>
       <div class="actions">
@@ -167,6 +168,14 @@
       </ol>
       <p class="fine center">On macOS 14 you can also right-click the app and choose <strong>Open</strong>. Prefer to build it yourself?
         <a href="https://github.com/Dark-Shaun/NotchStudio#build-it-yourself-for-developers">Build from source</a>, no warning at all.</p>
+      <div class="agent">
+        <h3>Or let your AI agent set it up</h3>
+        <p>Paste this into Claude Code, Codex, Cursor or any agent that can run commands on your Mac.
+          It builds Notch Studio from source, installs it and opens it.</p>
+        <pre class="prompt" tabindex="0" aria-label="Prompt to paste into your AI agent">Install Notch Studio on my Mac by following https://github.com/Dark-Shaun/NotchStudio/blob/main/INSTALL-WITH-AI.md exactly. Tell me before each step that needs a click or my password, and don't change any macOS security setting.</pre>
+        <p class="fine">The <a href="https://github.com/Dark-Shaun/NotchStudio/blob/main/INSTALL-WITH-AI.md">agent guide</a>
+          never uses <code>sudo</code> or turns off macOS security. Clicks, passwords and permissions stay with you.</p>
+      </div>
     </section>
 
     <section id="next" aria-labelledby="next-title">
