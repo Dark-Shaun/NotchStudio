@@ -11,7 +11,7 @@ while a timer runs, always, or only when you hover over the notch.
 **Website:** [dark-shaun.github.io/NotchStudio](https://dark-shaun.github.io/NotchStudio/) ·
 **[Watch the 45-second film](https://dark-shaun.github.io/NotchStudio/#film)**
 
-![The published island in the notch: focus timer, now playing, next meeting and word goal](docs/images/island.png)
+![The published island in the notch: focus timer, now playing, next meeting and word goal](docs/images/island.gif)
 
 Everything runs on your Mac. No account, no internet, no data leaves your computer.
 

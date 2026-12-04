@@ -15,3 +15,6 @@ Package.resolved
 
 # Local Claude Code preview config
 .claude/launch.json
+
+# Local launch kit: social videos, Product Hunt pictures, post drafts (not published)
+launch-kit/

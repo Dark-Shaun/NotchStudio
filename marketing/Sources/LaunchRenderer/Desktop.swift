@@ -42,18 +42,25 @@ struct Wallpaper: View {
 
 /// A plain menu bar with the notch gap in the middle.
 struct MenuBar: View {
+    /// For narrow (vertical video) canvases: only the clock and status icons.
+    var isCompact = false
+
     var body: some View {
         HStack(spacing: 22) {
-            Text("Notch Studio").fontWeight(.bold)
-            ForEach(["File", "Edit", "View", "Window", "Help"], id: \.self) { Text($0) }
+            if isCompact {
+                Text("9:41").monospacedDigit()
+            } else {
+                Text("Notch Studio").fontWeight(.bold)
+                ForEach(["File", "Edit", "View", "Window", "Help"], id: \.self) { Text($0) }
+            }
             Spacer()
             Image(systemName: "wifi")
             Image(systemName: "battery.75percent")
-            Text("Thu 9:41").monospacedDigit()
+            if !isCompact { Text("Thu 9:41").monospacedDigit() }
         }
         .font(.system(size: 13, weight: .medium))
         .foregroundStyle(Color.white.opacity(0.92))
-        .padding(.horizontal, 18)
+        .padding(.horizontal, isCompact ? 12 : 18)
         .frame(height: Brand.menuBarHeight)
         .background(Color.black.opacity(0.28))
     }
@@ -152,6 +159,43 @@ enum TileGeometry {
             y: CGFloat(insets.top + tile.frame.y),
             width: CGFloat(tile.frame.width),
             height: CGFloat(tile.frame.height)
+        )
+    }
+}
+
+/// Dims the Large island except one rectangle (a widget), with a teal outline around it.
+/// Drawn in island coordinates (540 × 306 with the timer strip).
+struct Spotlight: View {
+    var rect: CGRect
+
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            Path { path in
+                path.addRoundedRect(
+                    in: CGRect(x: 0, y: 0, width: 540, height: 306),
+                    cornerSize: CGSize(width: 30, height: 30)
+                )
+                path.addRoundedRect(in: rect, cornerSize: CGSize(width: 16, height: 16))
+            }
+            .fill(Color.black.opacity(0.62), style: FillStyle(eoFill: true))
+            RoundedRectangle(cornerRadius: 16).stroke(Brand.teal, lineWidth: 2)
+                .shadow(color: Brand.teal.opacity(0.8), radius: 10)
+                .frame(width: rect.width + 6, height: rect.height + 6)
+                .offset(x: rect.minX - 3, y: rect.minY - 3)
+        }
+        .frame(width: 540, height: 306, alignment: .topLeading)
+    }
+
+    /// The spotlight rectangle while touring `kinds`, `step` seconds each from `start`,
+    /// gliding to the next widget at the end of each step.
+    static func rect(at t: Double, start: Double, step: Double, kinds: [WidgetKind]) -> CGRect {
+        let index = (t - start) / step
+        let current = min(kinds.count - 1, max(0, Int(index)))
+        let next = min(kinds.count - 1, current + 1)
+        return Motion.mix(
+            TileGeometry.rect(of: kinds[current]),
+            TileGeometry.rect(of: kinds[next]),
+            Motion.progress(index - Double(current), 0.85, 1)
         )
     }
 }

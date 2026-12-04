@@ -33,12 +33,12 @@ struct EditorScene {
 
     // Points in the editor window (from the 1360 × 860 layout).
     private static let libraryRow: [WidgetKind: CGPoint] = [
-        .focusTimer: CGPoint(x: 116, y: 103), .wordGoal: CGPoint(x: 116, y: 150),
-        .nowPlaying: CGPoint(x: 116, y: 196), .nextMeeting: CGPoint(x: 116, y: 242),
+        .focusTimer: CGPoint(x: 131, y: 116), .wordGoal: CGPoint(x: 131, y: 169),
+        .nowPlaying: CGPoint(x: 131, y: 221), .nextMeeting: CGPoint(x: 131, y: 273),
     ]
     private static let dropPoint: [WidgetKind: CGPoint] = [
-        .focusTimer: CGPoint(x: 453, y: 233), .nowPlaying: CGPoint(x: 678, y: 176),
-        .nextMeeting: CGPoint(x: 678, y: 238), .wordGoal: CGPoint(x: 678, y: 291),
+        .focusTimer: CGPoint(x: 512, y: 263), .nowPlaying: CGPoint(x: 766, y: 199),
+        .nextMeeting: CGPoint(x: 766, y: 269), .wordGoal: CGPoint(x: 766, y: 329),
     ]
     private static let names: [WidgetKind: String] = [
         .focusTimer: "Focus timer", .wordGoal: "Word goal", .nowPlaying: "Now playing", .nextMeeting: "Next meeting",
@@ -47,11 +47,11 @@ struct EditorScene {
 
     /// Clicks after the drops: (time, point, resulting shot).
     private static let clicks: [(time: Double, point: CGPoint, shot: Shot)] = [
-        (6.4, CGPoint(x: 732, y: 82), .finished(.large)),
-        (7.15, CGPoint(x: 292, y: 82), .finished(.compact)),
-        (7.75, CGPoint(x: 366, y: 82), .finished(.medium)),
-        (8.35, CGPoint(x: 490, y: 82), .finished(.wings)),
-        (8.95, CGPoint(x: 430, y: 82), .finished(.large)),
+        (6.4, CGPoint(x: 827, y: 93), .finished(.large)),
+        (7.15, CGPoint(x: 330, y: 93), .finished(.compact)),
+        (7.75, CGPoint(x: 413, y: 93), .finished(.medium)),
+        (8.35, CGPoint(x: 553, y: 93), .finished(.wings)),
+        (8.95, CGPoint(x: 486, y: 93), .finished(.large)),
     ]
 
     private static let pointer: PointerPath = {

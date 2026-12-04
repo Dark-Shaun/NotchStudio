@@ -31,10 +31,10 @@ enum EndScenes {
         .opacity(Motion.window(t, 0, 4.5, fade: 0.35))
     }
 
-    static func endCard(_ t: Double, icon: NSImage?) -> some View {
+    static func endCard(_ t: Double, icon: NSImage?, canvas: CGSize = Brand.canvas) -> some View {
         let appear = Motion.progress(t, 0.2, 1.0)
         return ZStack {
-            Wallpaper()
+            Wallpaper().frame(width: canvas.width, height: canvas.height).clipped()
             VStack(spacing: 22) {
                 if let icon {
                     Image(nsImage: icon).resizable().frame(width: 150, height: 150)
@@ -53,7 +53,7 @@ enum EndScenes {
                     .opacity(Motion.progress(t, 1.3, 1.9))
             }
         }
-        .frame(width: Brand.canvas.width, height: Brand.canvas.height)
+        .frame(width: canvas.width, height: canvas.height)
         .background(Color.black)
     }
 }
