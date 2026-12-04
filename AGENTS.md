@@ -44,6 +44,7 @@ step's "done when" passes.
 ├── CLAUDE.md                  ← imports AGENTS.md + Claude Code specifics
 ├── README.md                  ← human quick start
 ├── INSTALL-WITH-AI.md         ← steps for an AI agent installing the app for a user
+├── ROADMAP.md                 ← public roadmap (keep in step with docs/PLAN.md)
 ├── Package.swift              ← the one Swift package (macOS 14, Swift 6)
 ├── .swift-format              ← formatter/linter config (enforced)
 ├── Config/                    ← entitlements and the app icon (AppIcon.icns)

@@ -135,6 +135,12 @@ Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md). Rules for contributors (hu
 in [AGENTS.md](AGENTS.md); the plan and island file
 format are in [docs/PLAN.md](docs/PLAN.md). The original mockup is in [reference/](reference/).
 
+## What's next
+
+Claude Code and Codex usage, Battery and Clock widgets are next (1.1), then more offline widgets,
+themes and easier installs. See the [roadmap](ROADMAP.md), and
+[share your idea](https://github.com/Dark-Shaun/NotchStudio/discussions).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
