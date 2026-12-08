@@ -1,6 +1,7 @@
 # Notch Studio
 
-Design what grows out of your MacBook's notch, then keep it there.
+Design what grows out of your MacBook's notch, then keep it there. Other notch apps give you a
+fixed layout; Notch Studio lets you design your own.
 
 Notch Studio is a native macOS app. You drag widgets onto an **island** (the black shape that
 hangs from the notch), size and color them, and design four sizes: Compact, Medium, Large and
@@ -28,6 +29,15 @@ without a notch, the island hangs from the top centre of the screen.
 4. Open **System Settings → Privacy & Security**, scroll down to *Security*, and click
    **Open Anyway** next to "Notch Studio was blocked". Confirm with your password or Touch ID.
 5. Notch Studio opens. You only do this once; after that it opens like any other app.
+
+No **Open Anyway** button, or it didn't work? Paste this into Terminal, then open the app again:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/Notch Studio.app"
+```
+
+It removes the "downloaded from the internet" mark from Notch Studio only. It doesn't change
+any macOS setting.
 
 ### Or let an AI agent install it
 

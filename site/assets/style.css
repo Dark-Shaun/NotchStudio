@@ -130,6 +130,8 @@ h3 { font-size: 20px; margin-bottom: 8px; }
 .steps p { color: var(--muted); margin: 0; }
 .num { flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(93, 202, 165, 0.14); color: var(--teal); font-weight: 700; display: grid; place-items: center; }
 .key { display: inline-block; padding: 0 10px; border-radius: 6px; background: #2d2d2b; color: var(--text); font-size: 15px; border: 1px solid rgba(255, 255, 255, 0.12); }
+.steps .alt { margin-top: 14px; }
+.steps .prompt { margin-top: 8px; font-size: 13px; }
 .mock { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px; padding: 14px 16px; border-radius: 12px; background: #1e1e1e; border: 1px solid rgba(255, 255, 255, 0.1); font-size: 14px; }
 .mock-text { color: #d8d8d8; }
 .mock-button { flex: none; padding: 4px 14px; border-radius: 7px; background: #3a3a3c; color: #fff; font-weight: 500; box-shadow: 0 0 0 3px var(--teal); }

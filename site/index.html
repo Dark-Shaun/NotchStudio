@@ -38,8 +38,8 @@
     <section class="hero" id="top">
       <p class="eyebrow">Free · Open source · macOS 14 or later</p>
       <h1>Design what lives <br>in your notch.</h1>
-      <p class="lead">Notch Studio turns the black notch on your MacBook into a small, useful island: a focus timer,
-        your music, your next meeting and today's word goal. You design it, it stays there.</p>
+      <p class="lead">Other notch apps give you a fixed layout. Notch Studio lets you design your own: drag in a
+        focus timer, your music, your next meeting and today's word goal, size and colour them, and it stays in your notch.</p>
       <div class="actions">
         <a class="button primary" href="https://github.com/Dark-Shaun/NotchStudio/releases/latest/download/NotchStudio-1.0.0.dmg">
           <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -163,6 +163,8 @@
             <span class="mock-text">"Notch Studio" was blocked to protect your Mac.</span>
             <span class="mock-button">Open Anyway</span>
           </div>
+          <p class="alt">No Open Anyway button? Paste this into Terminal instead, then open the app again:</p>
+          <pre class="prompt" tabindex="0" aria-label="Terminal command that lets Notch Studio open">xattr -dr com.apple.quarantine "/Applications/Notch Studio.app"</pre>
         </div></li>
         <li><span class="num">5</span><div><h3>Done</h3><p>Notch Studio opens. From now on it opens like any other app.</p></div></li>
       </ol>
