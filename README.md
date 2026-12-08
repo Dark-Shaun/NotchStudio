@@ -39,6 +39,16 @@ xattr -dr com.apple.quarantine "/Applications/Notch Studio.app"
 It removes the "downloaded from the internet" mark from Notch Studio only. It doesn't change
 any macOS setting.
 
+### Or install with Homebrew
+
+```bash
+brew tap dark-shaun/tap
+brew trust dark-shaun/tap
+brew install --cask notch-studio
+```
+
+The first launch still needs **Open Anyway** (or the Terminal line above).
+
 ### Or let an AI agent install it
 
 Paste this into Claude Code, Codex, Cursor, Gemini CLI or another agent that can run commands:
